@@ -36,13 +36,13 @@ JandJassesment/
 ├── prompt_builder.py        # Constructs structured prompts for LLM
 ├── llm_forecaster.py        # GPT4All wrapper and numeric parsing
 ├── metrics.py               # MAE, MAPE, RMSE calculations
-├── download_model.py        # Helper script to download LLM model
+
 ├── check_data.py            # Data validation script
 ├── Dockerfile               # ARM64-compatible container definition
 ├── requirements.txt         # Python dependencies
 ├── README.md                # This file
-├── LEARNING_GUIDE.md        # Educational guide for beginners
-├── RUN_GUIDE.md             # Step-by-step execution instructions
+
+
 ├── scripts/
 │   ├── run_all.sh          # Convenience runner script
 │   └── check_data.py       # Data validation helper
