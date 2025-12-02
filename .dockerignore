@@ -1,0 +1,45 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Outputs (will be generated in container)
+outputs/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git files and directories - exclude all git-related files
+.git/
+.gitignore
+.gitattributes
+.gitkeep
+.gitmodules
+*.git
+
+# Documentation files (exclude from Docker to reduce image size)
+RUN_GUIDE.md
+ASSESSMENT_INSTRUCTIONS.md
+LEARNING_GUIDE.md
+
+# Model files - exclude all models, they will be downloaded in the container
+models/*.gguf
+models/
+
+# Local test files
+*.log
+
